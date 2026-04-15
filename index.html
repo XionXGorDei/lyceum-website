@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Лицей — Новости</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">Первый IT Лицей</div>
+  <nav>
+    <a href="index.html">Новости</a>
+    <a href="events.html">Мероприятия</a>
+    <a href="study.html">Учеба</a>
+    <a href="about.html">О лицее</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <h1>Новости лицея</h1>
+
+  
+  <div class="featured">
+    <img src="image.jpg" alt="">
+    <div class="featured-content">
+      <h2>Юбилей лицея — 35 лет</h2>
+      <p>В лицее прошёл масштабный праздник с участием учеников, учителей и гостей. Мероприятие включало концерт и награждение.</p>
+    </div>
+  </div>
+
+  <div class="grid" id="news-container">
+    <script src="main.js"></script>
+
+    <div class="card">
+      <img src="https://picsum.photos/200">
+      <div class="card-content">
+        <h3>Лицейские звездочки 2026</h3>
+        <p>Творческий конкурс среди младших классов.</p>
+        <div class="date">26 января 2026</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/203">
+      <div class="card-content">
+        <h3>Общешкольное собрание</h3>
+        <p>Обсуждение важных вопросов с родителями.</p>
+        <div class="date">21 января 2026</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/202">
+      <div class="card-content">
+        <h3>Город мастеров</h3>
+        <p>Ученики проявили свои навыки на площадках.</p>
+        <div class="date">19 января 2026</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://picsum.photos/201">
+      <div class="card-content">
+        <h3>Дебаты: Закон и порядок</h3>
+        <p>Обсуждение актуальных правовых вопросов.</p>
+        <div class="date">20 января 2026</div>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <div class="footer-block">
+      <h3>Контакты лицея</h3>
+      <p>г. Петропавловск</p>
+      <p>Телефон: +7 (7152) 467046</p>
+      <p>Email: fitlyceum@sqo.gov.kz</p>
+    </div>
+
+    <div class="footer-block">
+      <h3>Помощь и поддержка</h3>
+      <p>Телефон доверия:</p>
+      <p class="highlight">+7 (7152) 46-13-60</p>
+
+      <p>Психологическая помощь:</p>
+      <p class="highlight">8-800-080-8150</p>
+    </div>
+
+    <div class="footer-block">
+      <h3>Защита прав детей</h3>
+      <p>Департамент:</p>
+      <p>+7 (7152) 46-06-54</p>
+      <p>+7 (7152) 46-58-61</p>
+
+      <p>Call-центр:</p>
+      <p class="highlight">111</p>
+    </div>
+
+  </div>
+
+</footer>
+<div id="news-modal" class="modal hidden">
+  <div class="modal-content">
+    
+    <span class="close" onclick="closeModal()">×</span>
+
+    <h1 id="modal-title"></h1>
+    <p class="date" id="modal-date"></p>
+    <img id="modal-image">
+    <p id="modal-text"></p>
+
+  </div>
+</div>
+</body>
+</html>

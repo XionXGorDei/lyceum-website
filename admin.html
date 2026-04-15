@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Админ панель</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="admin-layout">
+
+  <!-- ЛЕВАЯ ЧАСТЬ -->
+  <div class="left-panel">
+    <h2>Создание новости</h2>
+
+    <input id="title" placeholder="Заголовок">
+    <textarea id="text" placeholder="Текст новости"></textarea>
+    <input id="image" placeholder="Ссылка на изображение">
+
+    <button onclick="addNews()">Опубликовать</button>
+  </div>
+
+  <!-- ПРАВАЯ ЧАСТЬ (AI) -->
+  <div class="right-panel">
+    <h2>AI генерация</h2>
+
+    <input id="aiTitle" placeholder="Событие">
+    <textarea id="aiDesc" placeholder="Описание"></textarea>
+
+    <button onclick="generateAI()">Сгенерировать</button>
+  </div>
+
+</div>
+
+<h2 style="margin-top:30px;">Все новости</h2>
+<div id="admin-news"></div>
+<div class="bottom-actions">
+<div class="ai-modes">
+  <button class="mode active" data-mode="official">📢 Официальный</button>
+  <button class="mode" data-mode="fun">🎉 Праздничный</button>
+  <button class="mode" data-mode="short">📱 Коротко</button>
+</div>
+<div class="action-buttons">
+  <button onclick="previewNews()">👁 Предпросмотр</button>
+  <button onclick="saveDraft()">💾 Черновик</button>
+  <button onclick="loadDraft()">📂 Загрузить</button>
+</div>
+</div>
+<div id="preview" class="hidden"></div>
+<script src="admin.js"></script>
+<div id="toast"></div>
+</body>
+</html>
